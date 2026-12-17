@@ -34,5 +34,5 @@ Throughout this journey, I will document my daily activities, practical exercise
 
 ------------------------------------------
 Journey Period: October 19 – December 17, 2026
-Status: In Progress
+Status: Completed 
 ------------------------------------------
